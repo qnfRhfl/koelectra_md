@@ -1,0 +1,22 @@
+# API 키 - 절대 커밋하지 말 것
+api_key.txt
+.env
+*.key
+
+# 가상환경 (354MB)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 사전학습 모델 가중치 (198MB) - 허브에서 내려받으면 된다
+koelectra-base-v3-discriminator/
+koelectra-small-v3-discriminator/
+model_ko/
+model_en/
+*.safetensors
+*.bin
+
+# IDE
+.idea/
+.DS_Store
