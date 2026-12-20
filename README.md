@@ -6,6 +6,7 @@
 
 - 작성자: 김의진 (2022143005, AI소프트웨어개발)
 - 과목: 데이터 분석 프로젝트 (추형석 교수)
+- 저장소: https://github.com/qnfRhfl/koelectra_md
 
 ---
 
